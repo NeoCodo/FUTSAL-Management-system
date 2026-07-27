@@ -54,7 +54,7 @@ $courts = $conn->query("SELECT * FROM courts ORDER BY court_id ASC LIMIT 6");
             <line x1="105" y1="40" x2="105" y2="150" stroke="#ffffff" stroke-width="2" opacity="0.4" stroke-dasharray="4 4"/>
             <circle cx="105" cy="95" r="4" fill="#ffffff"/>
             <circle cx="190" cy="120" r="16" fill="#ffffff"/>
-            <path d="M190 108 l4 8 -4 4 -4 -4z" fill="#1e8e3e"/>
+            <path d="M190 108 l4 8 -4 4 -4 -4z" fill="#01ec57"/>
         </svg>
     </div>
 </section>

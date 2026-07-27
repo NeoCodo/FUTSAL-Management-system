@@ -47,7 +47,7 @@ a:hover { color: var(--green-dark); }
 /* ---------------- Top navbar (public site) ---------------- */
 .navbar {
     background: var(--navy);
-    color: #fff;
+    color: #ebe8e8;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -211,7 +211,7 @@ tbody tr:hover { background: #f7faf8; }
 /* ---------------- Auth pages (login/register) ---------------- */
 .auth-wrap {
     min-height: 100vh; display: flex; align-items: center; justify-content: center;
-    background: linear-gradient(135deg, #1a6b34, #16222e);
+    background: linear-gradient(135deg, #2bed09, #16222e);
     padding: 2rem;
 }
 .auth-card {
